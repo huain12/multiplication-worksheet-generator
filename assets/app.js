@@ -148,8 +148,9 @@ function downloadPDF(){
 }
 
 var pendingDownload=null;
+function loadGateAd(){var el=document.getElementById('gateAdSlot');if(!el)return;el.innerHTML='<div class="ad-label">Advertisement</div>';window.atOptions={key:'be7ffe4332e1e87ba5976d1004d75a06',format:'iframe',height:250,width:300,params:{}};var s=document.createElement('script');s.src='https://www.highperformanceformat.com/be7ffe4332e1e87ba5976d1004d75a06/invoke.js';el.appendChild(s);}
 function gateDownload(kind){
-  pendingDownload=kind;
+  pendingDownload=kind;loadGateAd();
   var m=$('gateModal');m.hidden=false;
   var s2=$('gateStep2');s2.disabled=true;s2.classList.add('disabled');
   $('gateStep1').focus();
