@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiplication Worksheet Generator — Free Printable Times Tables with Answer Key</title>
+<meta name="description" content="Free multiplication worksheet generator for teachers and parents. Choose tables 0–20, difficulty and question count, print or download PDF with a separate answer key page.">
+
+<link rel="canonical" href="https://huain12.github.io/multiplication-worksheet-generator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChalkTimes">
+<meta property="og:title" content="Multiplication Worksheet Generator — Free Printable Times Tables with Answer Key">
+<meta property="og:description" content="Free multiplication worksheet generator for teachers and parents. Choose tables 0–20, difficulty and question count, print or download PDF with a separate answer key page.">
+<meta property="og:url" content="https://huain12.github.io/multiplication-worksheet-generator/">
+<meta property="og:image" content="https://huain12.github.io/multiplication-worksheet-generator/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Multiplication Worksheet Generator — Free Printable Times Tables with Answer Key">
+<meta name="twitter:description" content="Free multiplication worksheet generator for teachers and parents. Choose tables 0–20, difficulty and question count, print or download PDF with a separate answer key page.">
+<meta name="theme-color" content="#123f3c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Multiplication Worksheet Generator \u2014 Free Printable Times Tables with Answer Key", "description": "Free multiplication worksheet generator for teachers and parents. Choose tables 0\u201320, difficulty and question count, print or download PDF with a separate answer key page.", "url": "https://huain12.github.io/multiplication-worksheet-generator/", "isPartOf": {"@type": "WebSite", "name": "ChalkTimes", "url": "https://huain12.github.io/multiplication-worksheet-generator/"}, "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are these multiplication worksheets really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can generate, print and download worksheets free for classroom, homeschool and home practice. Downloads show one short ad first, which keeps the tool free."}}, {"@type": "Question", "name": "Can I get an answer key?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tick \u201cInclude answer key\u201d and the answers are printed on a separate second page, so students never see them on the worksheet."}}, {"@type": "Question", "name": "Which tables can I practise?", "acceptedAnswer": {"@type": "Answer", "text": "Any range from 0 to 20. Use Easy (2\u20135), Medium (3\u20139), Hard (6\u201312), or set a custom range for one specific table, for example 7 to 7."}}, {"@type": "Question", "name": "Letter or A4?", "acceptedAnswer": {"@type": "Answer", "text": "Choose US Letter for the USA and Canada, A4 for the UK, Australia and most other countries. The preview updates instantly."}}]}</script>
+</head>
+<body>
+<header><div class="wrap top">
+<div class="logo" aria-hidden="true">×</div>
+<div class="brand">ChalkTimes<small>Multiplication Worksheets</small></div>
+<nav><a href="index.html">Generator</a><a href="times-table-worksheets.html">Times Tables</a><a href="grade-3.html">Grade 3</a><a href="grade-4.html">Grade 4</a><a href="timed-test.html">Timed Test</a><a href="how-to.html">How To</a></nav>
+<button class="themeBtn" id="themeBtn" type="button">Dark / Light</button>
+</div></header>
+<main class="wrap">
+<section class="hero"><h1>Free Multiplication Worksheet Generator</h1>
+<p>Make a printable times-table worksheet in seconds. Choose the tables, the number of questions and the difficulty, then print it or download a PDF with a separate answer key page. Built for teachers, parents and homeschoolers — no sign-up.</p></section>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="tool" id="generator">
+<section class="panel" aria-label="Worksheet options">
+<h2 style="margin-top:0">Make your worksheet</h2>
+<div class="presets">
+<button type="button" data-preset="grade3">Grade 3</button>
+<button type="button" data-preset="grade4">Grade 4</button>
+<button type="button" data-preset="timed">Timed test</button>
+<button type="button" data-preset="missing">Missing factor</button>
+</div>
+<label for="wsTitle">Worksheet title</label>
+<input type="text" id="wsTitle" value="Multiplication Practice" maxlength="60">
+<label for="difficulty">Difficulty</label>
+<select id="difficulty">
+<option value="easy">Easy — tables 2 to 5</option>
+<option value="medium" selected>Medium — tables 3 to 9</option>
+<option value="hard">Hard — tables 6 to 12</option>
+<option value="custom">Custom range below</option>
+</select>
+<div class="row2">
+<div><label for="tableMin">Tables from</label><input type="number" id="tableMin" value="2" min="0" max="20"></div>
+<div><label for="tableMax">Tables to</label><input type="number" id="tableMax" value="12" min="0" max="20"></div>
+</div>
+<label for="qCount">Number of questions (5–100)</label>
+<input type="number" id="qCount" value="30" min="5" max="100">
+<label for="format">Question style</label>
+<select id="format">
+<option value="horizontal" selected>Horizontal — 7 × 8 = ____</option>
+<option value="vertical">Vertical style list</option>
+<option value="missing">Missing factor — 7 × ___ = 56</option>
+</select>
+<label for="paper">Paper size</label>
+<select id="paper"><option value="letter" selected>US Letter</option><option value="a4">A4</option></select>
+<label class="check"><input type="checkbox" id="answerKey" checked> Include answer key (separate page)</label>
+<label class="check"><input type="checkbox" id="noDup" checked> No duplicate questions</label>
+<label class="check"><input type="checkbox" id="shuffle" checked> Shuffle question order</label>
+<button class="btn btn-main" id="regenBtn" type="button">↻ New random worksheet</button>
+<div class="actions">
+<button class="btn btn-teal" id="printBtn" type="button">Print</button>
+<button class="btn btn-amber" id="pdfBtn" type="button">Download PDF</button>
+<button class="btn btn-ghost" id="pngBtn" type="button">Download PNG</button>
+</div>
+<p id="status" role="status"></p>
+</section>
+<section aria-label="Worksheet preview"><div id="previewWrap"></div></section>
+</div>
+<div class="modal" id="gateModal" hidden role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+<div class="modal-box">
+<h2 id="gateTitle">Your worksheet is ready</h2>
+<p>Downloads are free. One short ad opens first, then your download button activates. Come back to this tab after the ad.</p>
+<button class="btn btn-amber" id="gateStep1" type="button" style="width:100%">Step 1 — Open ad &amp; continue</button>
+<button class="btn btn-teal disabled" id="gateStep2" type="button" style="width:100%;margin-top:10px" disabled>Step 2 — Download now</button>
+<button class="btn btn-ghost" id="gateClose" type="button" style="width:100%;margin-top:10px">Cancel</button>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="assets/app.js" defer></script>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Why teachers use ChalkTimes</h2>
+<div class="cards">
+<div class="card"><h3>Answer key included</h3><p>Every worksheet can include a clean answer key on page two, so marking a whole class set takes minutes, not half an hour.</p></div>
+<div class="card"><h3>Exactly the tables you taught</h3><p>Set a custom range like 6 to 8 after a lesson, or focus on one stubborn table, such as the 7s, until it sticks.</p></div>
+<div class="card"><h3>Fresh every time</h3><p>Questions are generated randomly with a no-duplicates option, so Monday's homework never matches Tuesday's.</p></div>
+</div>
+<h2>Pick a starting point</h2>
+<p><a href="grade-3.html">Grade 3 multiplication worksheets</a> cover the 2, 5 and 10 tables first, then 3, 4 and 6. <a href="grade-4.html">Grade 4 worksheets</a> push into the harder 6–12 tables. For fluency checks, try a <a href="timed-test.html">timed multiplication test</a> with 60 questions. Browse all options on the <a href="times-table-worksheets.html">times table worksheets</a> page, or read <a href="how-to.html">how to make a worksheet</a> step by step.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Frequently asked questions</h2><h3>Are these multiplication worksheets really free?</h3><p>Yes. You can generate, print and download worksheets free for classroom, homeschool and home practice. Downloads show one short ad first, which keeps the tool free.</p><h3>Can I get an answer key?</h3><p>Yes. Tick “Include answer key” and the answers are printed on a separate second page, so students never see them on the worksheet.</p><h3>Which tables can I practise?</h3><p>Any range from 0 to 20. Use Easy (2–5), Medium (3–9), Hard (6–12), or set a custom range for one specific table, for example 7 to 7.</p><h3>Letter or A4?</h3><p>Choose US Letter for the USA and Canada, A4 for the UK, Australia and most other countries. The preview updates instantly.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer><div class="wrap">
+<p><strong>ChalkTimes</strong> — free printable multiplication worksheets for teachers, parents and homeschoolers.</p>
+<p><a href="index.html">Generator</a><a href="how-to.html">How To</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></p>
+<p>Worksheets are generated in your browser. Print them for classroom and home use.</p>
+</div></footer>
+<script>
+(function(){var t=localStorage.getItem('chalktimes_theme');if(t)document.documentElement.setAttribute('data-theme',t);
+document.getElementById('themeBtn').addEventListener('click',function(){var cur=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',cur);localStorage.setItem('chalktimes_theme',cur);});})();
+</script>
+<script src="assets/ads.js" defer></script>
+</body>
+</html>

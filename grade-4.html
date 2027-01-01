@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grade 4 Multiplication Worksheets — Tables 6–12 with Answer Key</title>
+<meta name="description" content="Free Grade 4 multiplication worksheets for the harder 6–12 times tables, with missing-factor practice and a separate answer key page. Printable PDF.">
+
+<link rel="canonical" href="https://huain12.github.io/multiplication-worksheet-generator/grade-4.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChalkTimes">
+<meta property="og:title" content="Grade 4 Multiplication Worksheets — Tables 6–12 with Answer Key">
+<meta property="og:description" content="Free Grade 4 multiplication worksheets for the harder 6–12 times tables, with missing-factor practice and a separate answer key page. Printable PDF.">
+<meta property="og:url" content="https://huain12.github.io/multiplication-worksheet-generator/grade-4.html">
+<meta property="og:image" content="https://huain12.github.io/multiplication-worksheet-generator/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grade 4 Multiplication Worksheets — Tables 6–12 with Answer Key">
+<meta name="twitter:description" content="Free Grade 4 multiplication worksheets for the harder 6–12 times tables, with missing-factor practice and a separate answer key page. Printable PDF.">
+<meta name="theme-color" content="#123f3c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Grade 4 Multiplication Worksheets \u2014 Tables 6\u201312 with Answer Key", "description": "Free Grade 4 multiplication worksheets for the harder 6\u201312 times tables, with missing-factor practice and a separate answer key page. Printable PDF.", "url": "https://huain12.github.io/multiplication-worksheet-generator/grade-4.html", "isPartOf": {"@type": "WebSite", "name": "ChalkTimes", "url": "https://huain12.github.io/multiplication-worksheet-generator/"}, "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+
+</head>
+<body>
+<header><div class="wrap top">
+<div class="logo" aria-hidden="true">×</div>
+<div class="brand">ChalkTimes<small>Multiplication Worksheets</small></div>
+<nav><a href="index.html">Generator</a><a href="times-table-worksheets.html">Times Tables</a><a href="grade-3.html">Grade 3</a><a href="grade-4.html">Grade 4</a><a href="timed-test.html">Timed Test</a><a href="how-to.html">How To</a></nav>
+<button class="themeBtn" id="themeBtn" type="button">Dark / Light</button>
+</div></header>
+<main class="wrap">
+<h1 class="page">Grade 4 Multiplication Worksheets</h1>
+<p>Grade 4 (Year 4) tackles the harder tables: 6, 7, 9, 11 and 12, with all facts up to 12 × 12 expected by the end of the year. The generator below starts on the Grade 4 preset — tables 6–12, 40 questions, answer key included.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="tool" id="generator">
+<section class="panel" aria-label="Worksheet options">
+<h2 style="margin-top:0">Make your worksheet</h2>
+<div class="presets">
+<button type="button" data-preset="grade3">Grade 3</button>
+<button type="button" data-preset="grade4">Grade 4</button>
+<button type="button" data-preset="timed">Timed test</button>
+<button type="button" data-preset="missing">Missing factor</button>
+</div>
+<label for="wsTitle">Worksheet title</label>
+<input type="text" id="wsTitle" value="Multiplication Practice" maxlength="60">
+<label for="difficulty">Difficulty</label>
+<select id="difficulty">
+<option value="easy">Easy — tables 2 to 5</option>
+<option value="medium" selected>Medium — tables 3 to 9</option>
+<option value="hard">Hard — tables 6 to 12</option>
+<option value="custom">Custom range below</option>
+</select>
+<div class="row2">
+<div><label for="tableMin">Tables from</label><input type="number" id="tableMin" value="2" min="0" max="20"></div>
+<div><label for="tableMax">Tables to</label><input type="number" id="tableMax" value="12" min="0" max="20"></div>
+</div>
+<label for="qCount">Number of questions (5–100)</label>
+<input type="number" id="qCount" value="30" min="5" max="100">
+<label for="format">Question style</label>
+<select id="format">
+<option value="horizontal" selected>Horizontal — 7 × 8 = ____</option>
+<option value="vertical">Vertical style list</option>
+<option value="missing">Missing factor — 7 × ___ = 56</option>
+</select>
+<label for="paper">Paper size</label>
+<select id="paper"><option value="letter" selected>US Letter</option><option value="a4">A4</option></select>
+<label class="check"><input type="checkbox" id="answerKey" checked> Include answer key (separate page)</label>
+<label class="check"><input type="checkbox" id="noDup" checked> No duplicate questions</label>
+<label class="check"><input type="checkbox" id="shuffle" checked> Shuffle question order</label>
+<button class="btn btn-main" id="regenBtn" type="button">↻ New random worksheet</button>
+<div class="actions">
+<button class="btn btn-teal" id="printBtn" type="button">Print</button>
+<button class="btn btn-amber" id="pdfBtn" type="button">Download PDF</button>
+<button class="btn btn-ghost" id="pngBtn" type="button">Download PNG</button>
+</div>
+<p id="status" role="status"></p>
+</section>
+<section aria-label="Worksheet preview"><div id="previewWrap"></div></section>
+</div>
+<div class="modal" id="gateModal" hidden role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+<div class="modal-box">
+<h2 id="gateTitle">Your worksheet is ready</h2>
+<p>Downloads are free. One short ad opens first, then your download button activates. Come back to this tab after the ad.</p>
+<button class="btn btn-amber" id="gateStep1" type="button" style="width:100%">Step 1 — Open ad &amp; continue</button>
+<button class="btn btn-teal disabled" id="gateStep2" type="button" style="width:100%;margin-top:10px" disabled>Step 2 — Download now</button>
+<button class="btn btn-ghost" id="gateClose" type="button" style="width:100%;margin-top:10px">Cancel</button>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="assets/app.js" defer></script>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>The tables that need the most practice</h2>
+<p>7 × 8, 6 × 7, 8 × 9 and 7 × 9 are consistently the slowest facts. Set a custom range of 6 to 9 and turn duplicates off for focused drilling, then mix everything with a <a href="timed-test.html">timed test</a> to check real fluency.</p>
+<h2>Missing factor and division readiness</h2>
+<p>Once facts are secure, switch the question style to missing factor. Solving 9 × ___ = 63 is exactly the thinking children need for division and early algebra.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<p>Newer students should start with <a href="grade-3.html">Grade 3 worksheets</a>. See <a href="how-to.html">how the generator works</a> for custom ranges and paper sizes.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer><div class="wrap">
+<p><strong>ChalkTimes</strong> — free printable multiplication worksheets for teachers, parents and homeschoolers.</p>
+<p><a href="index.html">Generator</a><a href="how-to.html">How To</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></p>
+<p>Worksheets are generated in your browser. Print them for classroom and home use.</p>
+</div></footer>
+<script>
+(function(){var t=localStorage.getItem('chalktimes_theme');if(t)document.documentElement.setAttribute('data-theme',t);
+document.getElementById('themeBtn').addEventListener('click',function(){var cur=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',cur);localStorage.setItem('chalktimes_theme',cur);});})();
+</script>
+<script src="assets/ads.js" defer></script>
+</body>
+</html>
